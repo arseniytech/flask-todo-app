@@ -40,3 +40,4 @@ Then open url http://127.0.0.1:7345 in Chrome.
 
 
 # flask-todo-app
+# flask ci
