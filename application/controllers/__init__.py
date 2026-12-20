@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
-import todo
+from application.controllers.todo import todo_bp
 
 blueprints = [
-    todo.todo_bp
+    todo_bp
 ]
