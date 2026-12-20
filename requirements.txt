@@ -2,7 +2,6 @@ Flask==2.3.3
 Flask-Babel==2.0.0
 Flask-SQLAlchemy==3.0.5
 Flask-Migrate==4.0.4
-Flask-Script==2.0.6
 SQLAlchemy==2.0.23
 alembic==1.12.1
 Babel==2.12.1
