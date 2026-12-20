@@ -24,11 +24,8 @@ jobs:
         python -m pip install --upgrade pip
         pip install -r requirements.txt
 
-    - name: Initialize database
-      run: |
-        flask db init
-        flask db migrate -m "initial"
-        flask db upgrade
+    - name: Apply database migrations
+      run: flask db upgrade
       env:
         FLASK_APP: manage.py
 
